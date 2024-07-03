@@ -1,7 +1,14 @@
 # Home
 
-The 6G-SANDBOX Marketplace provides a list of appliances to expand the available components of your 6G-SANDBOX site.
-This repository includes the metadata and code used to generate the images you can download to your site before using them for your component.
+The [6G-SANDBOX Marketplace](https://marketplace.mobilesandbox.cloud:9443/appliance) provides a list of appliances to expand the available components of your 6G-SANDBOX site.
+This repository includes:
+- The code used to generate each appliance using packer.
+- The metadata shown in the marketplace regarding each component.
+
+If you want to replicate the code used in this repository for your testing, you can follow the steps of the [parent repository Wiki](https://github.com/OpenNebula/marketplace-community/wiki/community_apps) cloning this repository instead
+   ```
+   $ git clone --recurse-submodules https://github.com/6G-SANDBOX/marketplace-community.git
+   ```
 
 ## Contents
 
