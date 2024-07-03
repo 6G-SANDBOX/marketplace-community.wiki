@@ -14,12 +14,12 @@ If you want to replicate the code used in this repository for your testing, you 
 
 * [Marketplace Instructions](marketplace_instructions)
 * [6G-SANDBOX Apps](6gsandbox_apps)
-  * UERANSIM
+  * [UERANSIM](ueransim)
     * [Release Notes](ueransim_release)
     * [Overview](ueransim_intro)
     * [Quick Start](ueransim_quick)
     * [Features and usage](ueransim_feature)
-  * TNLCM
+  * [TNLCM](tnlcm)
     * [Release Notes](tnlcm_release)
     * [Overview](tnlcm_intro)
     * [Quick Start](tnlcm_quick)
