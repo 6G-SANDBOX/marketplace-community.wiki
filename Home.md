@@ -14,5 +14,5 @@ If you want to replicate the code used in this repository for your testing, you 
 
 * [Marketplace Instructions](marketplace_instructions)
 * [6G-SANDBOX Apps](6gsandbox_apps)
-  * [UERANSIM](ueransim)
   * [TNLCM](tnlcm)
+  * [UERANSIM](ueransim)
