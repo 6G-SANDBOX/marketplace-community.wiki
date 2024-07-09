@@ -1,1 +1,16 @@
 TODO: Instructions on how we raised the 6gsandbox marketplace using https://github.com/OpenNebula/appmarket-simple
+
+Quick schema. I'll complete it later
+
+1. First of all, after cloning (with the one-apps repository as submodule), edit in `community-apps/makefile_config` variables `DIR_APPLIANCES` and `DIR_METADATA`.  These variables are used in the custom script `community-apps/makefile_config/packer/update_metadata.sh`. Remove the script from `community-apps/makefile` if you don't want to use it
+
+2. Add your appliance name to makefile_config
+3. Copy `community-apps/packer/.service_example` and `community-apps/appliances/.example` and take them as templates
+4. In `community-apps/packer/service_<yourappliance>` modify the variables file, rename `example.pkr.hcl` as `<yourappliance>.pkr.hcl` and modify it if you need to.
+5. Do the serious configuration in `community-apps/appliances/<yourappliance>/appliance.sh`
+6. Write the metadata file at `appliances/service/<yourappliance>.yaml`
+
+`make <yourappliance>[version]`
+
+TODO: Continue on how to integrate the appmarket-simple with the created appliances.
+Most users won't care about this but we do
