@@ -43,8 +43,6 @@ The contextualization parameters ([CONTEXT section](https://docs.opennebula.io/s
 | Parameter               | Default        | Description                                                                          |
 | ----------------------- | -------------- | ------------------------------------------------------------------------------------ |
 | ``JENKINS_HOST``        | ``127.0.0.1``  | IP address of the Jenkins server used to deploy the Trial Networks                   |
-| ``JENKINS_JOB_DEPLOY``  | ``TN_DEPLOY``  | Name of the Jenkins pipeline used to deploy Trial Networks                           |
-| ``JENKINS_JOB_DESTROY`` | ``TN_DESTROY`` | Name of the Jenkins pipeline used to destroy Trial Networks                          |
 | ``JENKINS_PASSWORD``    | ``tnlcm``      | Password used to login into the Jenkins server to access and retrieve pipeline info. |
 | ``JENKINS_TOKEN``       |                | Token to authenticate while sending POST requests to the Jenkins Server API          |
 | ``JENKINS_USERNAME``    | ``tnlcm``      | Username used to login into the Jenkins server to access and retrieve pipeline info. |
