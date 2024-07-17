@@ -13,7 +13,6 @@ You can find the documentation on [TNLCM docs](https://github.com/6G-SANDBOX/TNL
 The latest version of TNLCM appliance can be downloaded from the OpenNebula public Marketplace. The appliance includes the [backend](https://github.com/6G-SANDBOX/TNLCM) and the [frontend](https://github.com/6G-SANDBOX/TNLCM_FRONTEND) of the TNLCM.
 
 * [v0.2.0](https://marketplace.mobilesandbox.cloud:9443/appliance/tnlcm020)
-* [v0.1.0](https://marketplace.mobilesandbox.cloud:9443/appliance/tnlcm010)
 
 ## Components
 
