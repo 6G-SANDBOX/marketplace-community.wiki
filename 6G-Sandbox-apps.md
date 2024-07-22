@@ -1,3 +1,6 @@
+# How to build appliances
+This 
+
 >[!NOTE] 
 > The custom makefile of this repository is edited so that after appliance is created, a script moves it to `DIR_APPLIANCES` and updates `DIR_METADATA`. This is useful for us to update the https://marketplace.mobilesandbox.cloud:9443/appliance in real time, but you probably won't need those steps.
 >Feel free to delete line `packer/update_metadata.sh "${DISTRO_NAME}" "${DISTRO_VER}" ${@}` of file `community-apps/Makefile`.
