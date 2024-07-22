@@ -1,6 +1,8 @@
-TODO: Instructions on how we raised the 6gsandbox marketplace using https://github.com/OpenNebula/appmarket-simple
+TODO: Complete with instructions on how we raised the 6gsandbox marketplace using https://github.com/OpenNebula/appmarket-simple
 
-Quick schema. I'll complete it later
+>[!NOTE] 
+> The custom makefile of this repository is edited so that after appliance is created, a script moves it to `DIR_APPLIANCES` and updates `DIR_METADATA`. This is useful for us to update the https://marketplace.mobilesandbox.cloud:9443/appliance in real time, but you probably won't need those steps.
+>Feel free to delete line `packer/update_metadata.sh "${DISTRO_NAME}" "${DISTRO_VER}" ${@}` of file `community-apps/Makefile`.
 
 1. First of all, after cloning (with the one-apps repository as submodule), edit in `community-apps/makefile_config` variables `DIR_APPLIANCES` and `DIR_METADATA`.  These variables are used in the custom script `community-apps/makefile_config/packer/update_metadata.sh`. Remove the script from `community-apps/makefile` if you don't want to use it
 
