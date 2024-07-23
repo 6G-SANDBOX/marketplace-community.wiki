@@ -1,5 +1,5 @@
 **[Home](Home)**
-* [Marketplace Instructions](marketplace_instructions)
-* [6G Sandbox apps](6G-Sandbox-apps)
+* [6G Sandbox Marketplace](6G-Sandbox-Marketplace)
+* [6G Sandbox Apps](6G-Sandbox-Apps)
   * [TNLCM](tnlcm)
   * [UERANSIM](ueransim)
