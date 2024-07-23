@@ -10,14 +10,25 @@
 # How to create your own Appliance
 Schematic and incomplete list. Still Work in Progress
 
+### Appliance building code
 1. Add your appliance name to makefile_config
-2. Appliance building code is 
-Copy `community-apps/packer/.service_example` and `community-apps/appliances/.example` and take them as templates
-4. In `community-apps/packer/service_<yourappliance>` modify the variables file, rename `example.pkr.hcl` as `<yourappliance>.pkr.hcl` and modify it if you need to.
-5. Do the serious configuration in `community-apps/appliances/<yourappliance>/appliance.sh`
-6. Write the metadata file at `appliances/service/<yourappliance>.yaml`
+2. Copy `community-apps/packer/.service_example/` and rename it as `community-apps/packer/service_<yourappliance>/`.
+3. Rename file `community-apps/packer/service_<yourappliance>/example.pkr.hcl` as `service_<yourappliance>`
+4. In file `community-apps/packer/service_<yourappliance>/variables.pkr.hcl` modify variable `appliance_name` with `service_<yourappliance>`
+5. Now copy `community-apps/appliances/.example/` and rename it as `community-apps/appliances/<yourappliance>/`
+6. Modify script `community-apps/appliances/<yourappliance>/appliance.sh` with all needed steps to configure your appliance.
+    - Script is separated into sections install, configure and bootstrap. Install are the steps executed when building the image, configure when raising the VM in a site, and bootstrap anytime the VM reboots.
+    - Before the install section of the script runs, you can add files to the building image from the packer file.
 
+Finally, run
 `make <yourappliance>[version]`
+
+If your makefile runs update_metadata.sh, do not build the image until you have a metadata file first
+
+### Appliance metadata
+
+1. Copy `appliances/service/.example.yaml`, rename it as `appliances/service/service_<yourappliance>.yaml` and modify it.
+2. Add a custom logo to `logos/`
 
 
 ---
