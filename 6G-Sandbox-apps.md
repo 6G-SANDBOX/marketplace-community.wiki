@@ -14,3 +14,12 @@ This
 6. Write the metadata file at `appliances/service/<yourappliance>.yaml`
 
 `make <yourappliance>[version]`
+
+
+---
+
+⚠️ Important when **updating** an existing appliance (building another image with packer and updating its yaml metadata):
+
+- update `version` value in the metadata, so that OpenNebula clients are forced to update their cached metadata
+- update `creation_time`, to current epoch time
+- image metadata (`size`, `checksums`) must also be current
