@@ -13,7 +13,7 @@ If you want to replicate the code used in this repository for your testing, you 
 
 ## Contents
 
-* [Marketplace Instructions](marketplace_instructions)
-* [6G-SANDBOX Apps](6gsandbox_apps)
+* [6G Sandbox Marketplace](6G-Sandbox-Marketplace)
+* [6G Sandbox Apps](6G-Sandbox-Apps)
   * [TNLCM](tnlcm)
   * [UERANSIM](ueransim)
