@@ -13,7 +13,7 @@ Schematic and incomplete list. Still Work in Progress
 ### Appliance building code
 1. Add your appliance name to makefile_config
 2. Copy `community-apps/packer/.service_example/` and rename it as `community-apps/packer/service_<yourappliance>/`.
-3. Rename file `community-apps/packer/service_<yourappliance>/example.pkr.hcl` as `service_<yourappliance>`
+3. Rename file `community-apps/packer/service_<yourappliance>/example.pkr.hcl` as `service_<yourappliance>`. Modify it so that it renaming any *example* reference, and so that it imports all the necessary files into the building image.
 4. In file `community-apps/packer/service_<yourappliance>/variables.pkr.hcl` modify variable `appliance_name` with `service_<yourappliance>`
 5. Now copy `community-apps/appliances/.example/` and rename it as `community-apps/appliances/<yourappliance>/`
 6. Modify script `community-apps/appliances/<yourappliance>/appliance.sh` with all needed steps to configure your appliance.
