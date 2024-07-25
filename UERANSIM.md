@@ -12,7 +12,6 @@ You can find more documentation about the UERANSIM project on their [official Wi
 :warning: This appliance is meant to be used together with a 5G core, not part of this appliance.
 
 
-
 ## Download
 
 The latest version of the UERANSIM appliance can be downloaded from the 6G-SANDBOX official Marketplace
@@ -92,3 +91,8 @@ In the UE config file, if CONTEXT variable `UE_GNBSEARCHLIST` is left undefined 
 Regarding the integration of the UERANSIM with 5G Cores deployed with Open5GS within OneKE, the `ueransim-gnb.service` will setup route `${oneke_subnet} via ${ONEKE_VNF}` as a `ExecStartPre`, with `oneke_subnet` assumed to be the /24 subnet of the address specified at `GNB_AMF_ADDRESS`.
 
 :warning: If either `ONEKE_VNF` or `GNB_AMF_ADDRESS` are not defined, no route will be defined at `ueransim-gnb.service`.
+
+## Known Issues and Limitations
+If you try to build this appliance in your own system, if will fail to do so the first time. The reason is that the packer code for the UERANSIM requires to already have the UERANSIM binaries precompiled in your system. However, the same `packer build` command of the makefile will proceed to download the required packages and compile the UERANSIM.
+
+Once compiled, the second time you attempt to build the UERANSIM, the files will be available to import and the build will succeed.
