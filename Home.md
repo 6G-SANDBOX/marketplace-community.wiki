@@ -8,7 +8,6 @@ This repository includes:
 If you want to replicate the code used in this repository for your testing, you can follow the steps of the [parent repository Wiki](https://github.com/OpenNebula/marketplace-community/wiki/community_apps) cloning this repository instead
    ```
    $ git clone --recurse-submodules https://github.com/6G-SANDBOX/marketplace-community.git
-   $ chmod +x marketplace-community/community-apps/packer/update_metadata.sh
    ```
 
 ## Contents
