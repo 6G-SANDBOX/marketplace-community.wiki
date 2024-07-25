@@ -15,5 +15,6 @@ If you want to replicate the code used in this repository for your testing, you 
 
 * [6G Sandbox Marketplace](6G-Sandbox-Marketplace)
 * [6G Sandbox Apps](6G-Sandbox-Apps)
-  * [TNLCM](tnlcm)
-  * [UERANSIM](ueransim)
+  * [jenkins](jenkins)
+  * [TNLCM](TNLCM)
+  * [UERANSIM](UERANSIM)
