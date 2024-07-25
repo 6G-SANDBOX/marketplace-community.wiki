@@ -93,6 +93,6 @@ Regarding the integration of the UERANSIM with 5G Cores deployed with Open5GS wi
 :warning: If either `ONEKE_VNF` or `GNB_AMF_ADDRESS` are not defined, no route will be defined at `ueransim-gnb.service`.
 
 ## Known Issues and Limitations
-If you try to build this appliance in your own system, if will fail to do so the first time. The reason is that the packer code for the UERANSIM requires to already have the UERANSIM binaries precompiled in your system. However, the same `packer build` command of the makefile will proceed to download the required packages and compile the UERANSIM.
+If you try to build this appliance in your own system, if will fail to do so the first time. The reason is that the packer code for the UERANSIM requires to already have the UERANSIM binaries precompiled in your system. However, the same `packer build` command of the makefile will proceed to download the required packages and compile the source code from the UERANSIM repository.
 
 Once compiled, the second time you attempt to build the UERANSIM, the files will be available to import and the build will succeed.
