@@ -47,6 +47,6 @@ The parameters should be provided in the CONTEXT section of the Virtual Machine 
 | `OPENNEBULA_USERNAME`      | The OpenNebula username used to deploy each component                 | \<undefined\> |
 | `OPENNEBULA_PASSWORD`      | The OpenNebula password matching OPENNEBULA_USERNAME                  | \<undefined\> |
 | `OPENNEBULA_INSECURE`      | Allow insecure connexion into the OpenNebula XML-RPC Endpoint API (skip TLS verification) | `true` |
-| `AWS_ACCESS_KEY_ID`        | S3 Storage access key. Same as used in the MinIO instance             | \<undefined\> |
-| `AWS_SECRET_ACCESS_KEY`    | S3 Storage secret key. Same as used in the MinIO instance             | \<undefined\> |
+| `AWS_ACCESS_KEY_ID`        | S3 Storage access key. Same as used in the [MinIO instance](https://github.com/OpenNebula/one-apps/wiki/minio_feature) | \<undefined\> |
+| `AWS_SECRET_ACCESS_KEY`    | S3 Storage secret key. Same as used in the [MinIO instance](https://github.com/OpenNebula/one-apps/wiki/minio_feature) | \<undefined\> |
 
