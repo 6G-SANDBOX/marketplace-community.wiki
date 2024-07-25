@@ -1,4 +1,5 @@
 # How to build existing Appliances
+🧑‍🏭 This page might be incomplete. Admins will add more steps when they have some spare time ⌛ . If information is inaccurate or insufficient, please do not hesitate to contact them/us. Your feedback is greatly apreciated.
 
 >[!NOTE] 
 > The custom makefile of this repository is edited so that after appliance is created, a script moves it to `$DIR_APPLIANCES` and updates `$DIR_METADATA`. This is useful for us to update the https://marketplace.mobilesandbox.cloud:9443/appliance in real time, but you probably won't need those steps.
