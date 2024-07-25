@@ -53,11 +53,9 @@ The appliance comes with the necessary [UERANSIM](https://github.com/aligungr/UE
 :warning: This appliance is meant to be used together with a 5G core, not part of this appliance.
 
 ## Contextualization
-Contextualization parameters provided in the Virtual Machine template ([CONTEXT section](https://docs.opennebula.io/6.8/management_and_operations/references/template.html?highlight=context#context-section)) control the initial VM configuration. Except for the common set of parameters supported by every appliance on the OpenNebula Marketplace, there are few specific to the particular UERANSIM appliance.
-
-`GNB_*` and `UE_*` parameters replace the variables of their respective config file at `/etc/ueransim/`.
-
-`RUN_GNB` and `RUN_UE` determine if their respective service should be started at boot time.
+Contextualization parameters provided in the Virtual Machine template ([CONTEXT section](https://docs.opennebula.io/6.8/management_and_operations/references/template.html?highlight=context#context-section)) control the initial VM configuration. Except for the common set of parameters supported by every appliance on the OpenNebula Marketplace, there are few specific to this particular UERANSIM appliance.
+* `GNB_*` and `UE_*` parameters replace the variables of their respective config file at `/etc/ueransim/`.
+* `RUN_GNB` and `RUN_UE` determine if their respective service should be started at boot time.
 
 The parameters should be provided in the CONTEXT section of the Virtual Machine template, read the [OpenNebula Management and Operations Guide](https://docs.opennebula.io/stable/management_and_operations) for more details.
 
