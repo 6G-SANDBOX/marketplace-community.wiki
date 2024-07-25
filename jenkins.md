@@ -41,7 +41,7 @@ The parameters should be provided in the CONTEXT section of the Virtual Machine 
 |----------------------------|-----------------------------------------------------------------------|---------------|
 | `JENKINS_USERNAME`         | The username for the Jenkins admin user                               | `admin`       |
 | `JENKINS_PASSWORD`         | The password for the Jenkins admin user                               | `admin`       |
-| `ANSIBLE_VAULT_PASSWORD`   | Password to encrypt and decrypt the 6G-Sandbox-Sites repository files for your site using Ansible Vault | \<undefined\> |
+| `ANSIBLE_VAULT_PASSWORD`   | Password to encrypt and decrypt the [6G-Sandbox-Sites repository](https://github.com/6G-SANDBOX/6G-Sandbox-Sites) files for your site using Ansible Vault | \<undefined\> |
 | `OPENNEBULA_ENDPOINT`      | The URL of your OpenNebula XML-RPC Endpoint API (for example, 'http://example.com:2633/RPC2') | \<undefined\> |
 | `OPENNEBULA_FLOW_ENDPOINT` | The URL of your OneFlow HTTP Endpoint API (for example, 'http://example.com:2474')            | \<undefined\> |
 | `OPENNEBULA_USERNAME`      | The OpenNebula username used to deploy each component                 | \<undefined\> |
