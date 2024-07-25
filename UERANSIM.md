@@ -1,6 +1,6 @@
 ## Overview
 <p align="center">
-  <a href="https://github.com/aligungr/UERANSIM"><img src="https://raw.githubusercontent.com/aligungr/UERANSIM/master/.github/logo.png" width="75" title="UERANSIM"></a>
+  <a href="https://github.com/aligungr/UERANSIM"><img src="https://github.com/6G-SANDBOX/marketplace-community/blob/master/logos/ueransim.png?raw=true" width="200" title="UERANSIM"></a>
 </p>
 
 **[UERANSIM](https://github.com/aligungr/UERANSIM)** <small>(pronounced "ju-i ræn sɪm")</small>, is an open source state-of-the-art 5G UE and RAN (gNodeB) simulator. This appliance can be used for testing 5G Core Networks and studying 5G Systems implementing the following technologies:
