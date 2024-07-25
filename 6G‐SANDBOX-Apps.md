@@ -1,15 +1,28 @@
 # How to build existing Appliances
-🧑‍🏭 This page might be incomplete. Admins will add more steps when they have some spare time ⌛ . If information is inaccurate or insufficient, please do not hesitate to contact them/us. Your feedback is greatly apreciated.
 
 >[!NOTE] 
-> The custom makefile of this repository is edited so that after appliance is created, a script moves it to `$DIR_APPLIANCES` and updates `$DIR_METADATA`. This is useful for us to update the https://marketplace.mobilesandbox.cloud:9443/appliance in real time, but you probably won't need those steps.
-> Feel free to delete line `packer/update_metadata.sh "${DISTRO_NAME}" "${DISTRO_VER}" ${@}` of file `community-apps/Makefile` if you are not building appliances in a workspace with a Marketplace web server.
+> The custom makefile of this repository assumes you are running a Marketplace Server in the same system, so it is edited so that after appliance is created, a script moves the resulting qcow to `$DIR_APPLIANCES` and a metadata file is created/updated in `$DIR_METADATA`. This automation streamlines the CD process (we use it in the [6G-SANDBOX Marketplace](https://marketplace.mobilesandbox.cloud:9443/appliance)) but it might be unnecessary if you only plan to generate the qcow.
+> To disable this behaviour, go to file `community-apps/Makefile` and delete line `packer/update_metadata.sh "${DISTRO_NAME}" "${DISTRO_VER}" ${@}` before running any `make` command.
 > Variables `$DIR_APPLIANCES` and `$DIR_METADATA` can be modified from file `community-apps/Makefile.config` and are used in the custom script `community-apps/makefile_config/packer/update_metadata.sh`.
 
-1. i dont remember, you need to build the original distro image first form one-apps, but i need to check how do you check which one was it not from memory
+1. Go to the `one-apps` directory (the one downloaded as a submodule) and generate the base image for the appliance/s you desire to build. For now, all available appliances use the Ubuntu 22.04 image so this is a braindead step.
+```bash
+$ cd marketplace-community/one-apps
+$ sudo make ubuntu2204
+```
+This will generate the file `one-apps/export/ubuntu2204.qcow2`
+
+2. Go to the `community-apps` directory and generate your desired appliance/s. For example, to generate TNLCM appliance:
+```bash
+$ cd ../community-apps
+$ sudo make                   # This will show the name of all available appliances to build
+$ sudo make service_TNLCM
+```
+This will generate the image file `community-apps/export/service_TNLCM.qcow2`, and if you leaved the "update_metadata.sh" reference in the Makefile, it will be moved to `$DIR_APPLIANCES`.
+
 
 # How to create your own Appliance
-Schematic and incomplete list. Still Work in Progress
+🧑‍🏭 This guide might still be incomplete. Admins will add more steps when they have some spare time ⌛ . If information is inaccurate or insufficient, please do not hesitate to contact them/us. Your feedback is greatly apreciated.
 
 ### Appliance building code
 1. Add your appliance name to makefile_config
