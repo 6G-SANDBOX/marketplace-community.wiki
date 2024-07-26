@@ -9,8 +9,8 @@ $ git clone --recurse-submodules https://github.com/6G-SANDBOX/marketplace-commu
 
 ## Contents
 
-* [6G-SANDBOX Marketplace](6G\-SANDBOX-Marketplace)
-* [6G-SANDBOX Apps](6G\-SANDBOX-Apps)
+* [6G-SANDBOX Marketplace](6G-SANDBOX%20Marketplace)
+* [6G-SANDBOX Apps](6G-SANDBOX%20Apps)
   * [jenkins](jenkins)
   * [TNLCM](TNLCM)
   * [UERANSIM](UERANSIM)
