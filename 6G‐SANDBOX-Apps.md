@@ -1,7 +1,7 @@
 # How to build existing Appliances
 
 >[!NOTE] 
-> The custom makefile of this repository assumes you are running a Marketplace Server in the same system, so it is edited so that after appliance is created, a script moves the resulting qcow to `$DIR_APPLIANCES` and a metadata file is created/updated in `$DIR_METADATA`. This automation streamlines the CD process (we use it in the [6G-SANDBOX Marketplace](https://marketplace.mobilesandbox.cloud:9443/appliance)) but it might be unnecessary if you only plan to generate the qcow.
+> The custom makefile of this repository assumes you are running a Marketplace Server in the same system. After each appliance is created, the makefile is configured to run a script that moves the resulting qcow to `$DIR_APPLIANCES` and create/update the metadata file in `$DIR_METADATA`. This automation streamlines the Continuous Delivery process of the appliances (we use it in the [6G-SANDBOX Marketplace](https://marketplace.mobilesandbox.cloud:9443/appliance)) but it might be unnecessary if you plan to just generate the qcow.
 > To disable this behaviour, go to file `community-apps/Makefile` and delete line `packer/update_metadata.sh "${DISTRO_NAME}" "${DISTRO_VER}" ${@}` before running any `make` command.
 > Variables `$DIR_APPLIANCES` and `$DIR_METADATA` can be modified from file `community-apps/Makefile.config` and are used in the custom script `community-apps/makefile_config/packer/update_metadata.sh`.
 
