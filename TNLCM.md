@@ -1,6 +1,6 @@
 ## Overview
 <p align="center">
-  <a href="https://github.com/6G-SANDBOX/TNLCM"><img src="https://raw.githubusercontent.com/6G-SANDBOX/TNLCM/main/docs/static/TNLCM.png" width="300" title="TNLCM"></a>
+  <a href="https://github.com/6G-SANDBOX/TNLCM"><img src="https://raw.githubusercontent.com/6G-SANDBOX/TNLCM/main/docs/images/TNLCM.png" width="300" title="TNLCM"></a>
 </p>
 
 **[TNLCM](https://github.com/6G-SANDBOX/TNLCM)** has been designed as a modular application, with the intention of making certain components easily replaceable or extended, while minimizing the effect of changes in other parts of the application. At the same time, there is an emphasis on re-usability, where several data structures and generic logic can be shared between the different components of the application.
@@ -12,14 +12,14 @@ You can find the documentation on [TNLCM docs](https://github.com/6G-SANDBOX/TNL
 
 The latest version of TNLCM appliance can be downloaded from the OpenNebula public Marketplace. The appliance includes the [backend](https://github.com/6G-SANDBOX/TNLCM) and the [frontend](https://github.com/6G-SANDBOX/TNLCM_FRONTEND) of the TNLCM.
 
-* [v0.2.0](https://marketplace.mobilesandbox.cloud:9443/appliance/tnlcm020)
+* [v0.3.0](https://marketplace.mobilesandbox.cloud:9443/appliance/tnlcm030)
 
 ## Components
 
 | Component                 | Version   |
 | ------------------------- | --------- |
 | Ubuntu                    | 22.04 LTS |
-| TNLCM backend + frontend  | v0.2.0    |
+| TNLCM backend + frontend  | v0.3.0    |
 | Contextualization package | 6.10.0    |
 
 ## Requirements
@@ -49,4 +49,4 @@ The contextualization parameters ([CONTEXT section](https://docs.opennebula.io/s
 
 ### TNLCM backend
 
-To configure TNLCM backend use the parameter ``JENKINS_HOST``, ``JENKINS_JOB_DEPLOY``, ``JENKINS_JOB_DESTROY``, ``JENKINS_PASSWORD``, ``JENKINS_TOKEN``, ``JENKINS_USERNAME`` and ``ANSIBLE_VAULT``. All parameters are mandatory. If any of them are missing, TNLCM will throw an error.
+To configure TNLCM backend use the parameter ``JENKINS_HOST``, ``JENKINS_DEPLOY_PIPELINE``, ``JENKINS_DESTROY_PIPELINE``, ``JENKINS_PASSWORD``, ``JENKINS_TOKEN``, ``JENKINS_USERNAME`` and ``ANSIBLE_VAULT``. All parameters are mandatory. If any of them are missing, TNLCM will throw an error.
