@@ -1,6 +1,6 @@
 ## Overview
 
-**[ELCM](https://github.com/6G-SANDBOX/ELCM)** has been designed as a modular application, with the intention of making certain components easily replaceable or extended, while minimizing the effect of changes in other parts of the application. At the same time, there is an emphasis on re-usability, where several data structures and generic logic can be shared between the different components of the application.
+**[ELCM](https://github.com/6G-SANDBOX/ELCM)**
 
 You can find the documentation on [ELCM docs](https://github.com/6G-SANDBOX/ELCM/tree/main/docs).
 
