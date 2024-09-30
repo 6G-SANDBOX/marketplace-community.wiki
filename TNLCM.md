@@ -39,14 +39,17 @@ This appliance comes with TNLCM backend and frontend installed, following [TNLCM
 ### Contextualization
 The contextualization parameters ([CONTEXT section](https://docs.opennebula.io/stable/management_and_operations)) in the VM template controls the configuration of the service, see the table below:
 
-| Parameter               | Default        | Description                                                                          |
-| ----------------------- | -------------- | ------------------------------------------------------------------------------------ |
-| ``JENKINS_HOST``        | ``127.0.0.1``  | IP address of the Jenkins server used to deploy the Trial Networks                   |
-| ``JENKINS_PASSWORD``    | ``tnlcm``      | Password used to login into the Jenkins server to access and retrieve pipeline info. |
-| ``JENKINS_TOKEN``       |                | Token to authenticate while sending POST requests to the Jenkins Server API          |
-| ``JENKINS_USERNAME``    | ``tnlcm``      | Username used to login into the Jenkins server to access and retrieve pipeline info. |
-| ``ANSIBLE_VAULT``       |                | Password used to decrypt the contents of the 6G-Sandbox-Sites repository file        |
+| Parameter                            | Default        | Description                                                                          |
+| ------------------------------------ | -------------- | ------------------------------------------------------------------------------------ |
+| ``ONEAPP_TNLCM_JENKINS_HOST``        | ``127.0.0.1``  | IP address of the Jenkins server used to deploy the Trial Networks                   |
+| ``ONEAPP_TNLCM_JENKINS_PASSWORD``    | ``tnlcm``      | Password used to login into the Jenkins server to access and retrieve pipeline info. |
+| ``ONEAPP_TNLCM_JENKINS_TOKEN``       |                | Token to authenticate while sending POST requests to the Jenkins Server API          |
+| ``ONEAPP_TNLCM_JENKINS_USERNAME``    | ``tnlcm``      | Username used to login into the Jenkins server to access and retrieve pipeline info. |
+| ``ONEAPP_TNLCM_ANSIBLE_VAULT``       |                | Password used to decrypt the contents of the 6G-Sandbox-Sites repository file        |
+| ``ONEAPP_TNLCM_ADMIN_USER``          | ``tnlcm``      | Name of the administrator user that is created by default                            |
+| ``ONEAPP_TNLCM_ADMIN_PASSWORD``      | ``tnlcm``      | Administrator user password created by default                                       |
+| ``ONEAPP_TNLCM_ADMIN_EMAIL``         |                | Email of the administrator user that is created by default                           |
 
 ### TNLCM backend
 
-To configure TNLCM backend use the parameter ``JENKINS_HOST``, ``JENKINS_DEPLOY_PIPELINE``, ``JENKINS_DESTROY_PIPELINE``, ``JENKINS_PASSWORD``, ``JENKINS_TOKEN``, ``JENKINS_USERNAME`` and ``ANSIBLE_VAULT``. All parameters are mandatory. If any of them are missing, TNLCM will throw an error.
+To configure TNLCM backend use the parameter ``ONEAPP_TNLCM_JENKINS_HOST``, ``ONEAPP_TNLCM_JENKINS_PASSWORD``, ``ONEAPP_TNLCM_JENKINS_TOKEN``, ``ONEAPP_TNLCM_JENKINS_USERNAME``, ``ONEAPP_TNLCM_ANSIBLE_VAULT``, ``ONEAPP_TNLCM_ADMIN_USER``, ``ONEAPP_TNLCM_ADMIN_PASSWORD`` and ``ONEAPP_TNLCM_ADMIN_EMAIL``. All parameters are mandatory. If any of them are missing, TNLCM will throw an error.
