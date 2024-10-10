@@ -12,14 +12,14 @@ You can find the documentation on [TNLCM docs](https://github.com/6G-SANDBOX/TNL
 
 The latest version of TNLCM appliance can be downloaded from the OpenNebula public Marketplace. The appliance includes the [backend](https://github.com/6G-SANDBOX/TNLCM) and the [frontend](https://github.com/6G-SANDBOX/TNLCM_FRONTEND) of the TNLCM.
 
-* [v0.3.0](https://marketplace.mobilesandbox.cloud:9443/appliance/tnlcm030)
+* [v0.3.2](https://marketplace.mobilesandbox.cloud:9443/appliance/tnlcm032)
 
 ## Components
 
 | Component                 | Version   |
 | ------------------------- | --------- |
 | Ubuntu                    | 22.04 LTS |
-| TNLCM backend + frontend  | v0.3.0    |
+| TNLCM backend + frontend  | v0.3.2    |
 | Contextualization package | 6.10.0    |
 
 ## Requirements
