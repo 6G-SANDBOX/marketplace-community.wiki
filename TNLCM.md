@@ -51,4 +51,4 @@ The contextualization parameters ([CONTEXT section](https://docs.opennebula.io/s
 
 ### TNLCM backend
 
-To configure TNLCM backend use the parameter ``ONEAPP_TNLCM_JENKINS_HOST``, ``ONEAPP_TNLCM_JENKINS_PASSWORD``, ``ONEAPP_TNLCM_JENKINS_TOKEN``, ``ONEAPP_TNLCM_JENKINS_USERNAME``, ``ONEAPP_TNLCM_ANSIBLE_VAULT``, ``ONEAPP_TNLCM_ADMIN_USER``, ``ONEAPP_TNLCM_ADMIN_PASSWORD`` and ``ONEAPP_TNLCM_ADMIN_EMAIL``. All parameters are mandatory. If any of them are missing, TNLCM will throw an error.
+To configure TNLCM backend use the parameter ``ONEAPP_TNLCM_JENKINS_HOST``, ``ONEAPP_TNLCM_JENKINS_PASSWORD``, ``ONEAPP_TNLCM_JENKINS_TOKEN``, ``ONEAPP_TNLCM_JENKINS_USERNAME``, ``ONEAPP_TNLCM_ANSIBLE_VAULT``, ``ONEAPP_TNLCM_ADMIN_USER`` and ``ONEAPP_TNLCM_ADMIN_PASSWORD``. All parameters are mandatory. If any of them are missing, TNLCM will throw an error.
