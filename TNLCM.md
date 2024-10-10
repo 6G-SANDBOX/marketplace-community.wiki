@@ -48,7 +48,6 @@ The contextualization parameters ([CONTEXT section](https://docs.opennebula.io/s
 | ``ONEAPP_TNLCM_ANSIBLE_VAULT``       |                | Password used to decrypt the contents of the 6G-Sandbox-Sites repository file        |
 | ``ONEAPP_TNLCM_ADMIN_USER``          | ``tnlcm``      | Name of the administrator user that is created by default                            |
 | ``ONEAPP_TNLCM_ADMIN_PASSWORD``      | ``tnlcm``      | Administrator user password created by default                                       |
-| ``ONEAPP_TNLCM_ADMIN_EMAIL``         |                | Email of the administrator user that is created by default                           |
 
 ### TNLCM backend
 
