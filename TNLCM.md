@@ -45,7 +45,7 @@ The contextualization parameters ([CONTEXT section](https://docs.opennebula.io/s
 | ``ONEAPP_TNLCM_JENKINS_PASSWORD``    | ``tnlcm``      | Password used to login into the Jenkins server to access and retrieve pipeline info. |
 | ``ONEAPP_TNLCM_JENKINS_TOKEN``       |                | Token to authenticate while sending POST requests to the Jenkins Server API          |
 | ``ONEAPP_TNLCM_JENKINS_USERNAME``    | ``tnlcm``      | Username used to login into the Jenkins server to access and retrieve pipeline info. |
-| ``ONEAPP_TNLCM_ANSIBLE_VAULT``       |                | Password used to decrypt the contents of the 6G-Sandbox-Sites repository file        |
+| ``ONEAPP_TNLCM_SITES_TOKEN``         |                | Password used to decrypt the contents of the 6G-Sandbox-Sites repository file        |
 | ``ONEAPP_TNLCM_ADMIN_USER``          | ``tnlcm``      | Name of the administrator user that is created by default                            |
 | ``ONEAPP_TNLCM_ADMIN_PASSWORD``      | ``tnlcm``      | Administrator user password created by default                                       |
 
