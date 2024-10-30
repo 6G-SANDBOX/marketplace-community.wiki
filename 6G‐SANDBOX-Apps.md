@@ -1,3 +1,33 @@
+# Prerequisites
+In order to build appliances, you first need to have packer installed in your chosen system.
+If you plan to build appliances on a VM make sure to have *nested virtualization* to be able to use kvm inside the VM. To do that, you need to load the option for your hypervisor kernel module.
+```bash
+# Replace kvm_intel with kvm_amd depending on your CPU
+cat /sys/module/kvm_intel/parameters/nested  # Check if hosts already permits nested virtualization
+# Create a modprobe file to enable the option
+echo "options kvm_intel nested=1" > /etc/modprobe.d/kvm_intel.conf
+# Enable VMCS Shadowing. Speeds up the nested virtualization (i don't remember the source of this)
+echo "options kvm-intel enable_shadow_vmcs=1" >> /etc/modprobe.d/kvm_intel.conf
+update-initramfs -u -k all
+
+### To apply the changes you can either reboot the system, or just reload the module (you still need to have no active VMs in the host)
+modprobe -r kvm_intel
+modprobe kvm_intel nested=1
+```
+
+
+To install Packer, these scripts is what we used
+```bash
+###### Ubuntu 22.04 ######
+### Install QEMU/KVM (probably some packages are not needed but better safe than sorry)
+apt install qemu qemu-system-x86 qemu-utils libnbd-bin nbdkit fuse2fs qemu-system ovmf cloud-utils cloud-image-utils parted genisoimage guestfs-tools make nginx dpkg rpm rsync ruby 
+### Install Packer
+curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/hashicorp.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/hashicorp.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list > /dev/null
+sudo apt update && sudo apt install packer
+```
+
+
 # How to build existing Appliances
 
 >[!NOTE] 
